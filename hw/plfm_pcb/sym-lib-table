@@ -1,0 +1,3 @@
+(sym_lib_table
+  (lib (name "plfm_pcb")(type "KiCad")(uri "${KIPRJMOD}/plfm_pcb.kicad_sym")(options "")(descr ""))
+)
